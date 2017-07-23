@@ -10,6 +10,8 @@ This generates a target folder, containing the RoadNetworkInputGenerator.jar fil
 
 **java -jar RoadNetworkInputGenerator.jar _radius_ _latitude_ _longitude_**
 
+Radius is specified in meters, while latitude and longitude are the coordinates for the point of interest from which the sample data shall be created.
+
 ## Generated Ouput
 
 Currently the generator creates two types of output. A **__terrain.json__** file, containing all rivers, lakes and forrests within the specified radius as well as a **topology.tif** file, which is a heightmap gotten from the [SRTM](https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission) data.
