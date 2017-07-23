@@ -1,4 +1,4 @@
-Welcome to the RoadNetworkInputGenerator wiki!The aim of this project is the generation of input data that can be fed to the RoadNetorkGenerator porject (See [RoadNetworkGenerator](https://github.com/LGrege/RoadNetworkGenerator/wiki)).
+Welcome to the RoadNetworkInputGenerator wiki! The aim of this project is the generation of input data that can be fed to the RoadNetorkGenerator porject (See [RoadNetworkGenerator](https://github.com/LGrege/RoadNetworkGenerator/wiki)).
 
 ## Usage
 
