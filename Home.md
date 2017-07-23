@@ -14,4 +14,4 @@ This generates a target folder, containing the RoadNetworkInputGenerator.jar fil
 
 Currently the generator creates two types of output. A terrain.json file, containing all rivers, lakes and forrests within the specified radius, as well as a topology.tif file, which is a heightmap gotten from the [SRTM](https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission) data.
 
-![Topology image](https://github.com/LGrege/RoadNetworkInputGenerator/blob/master/topology.tif)
+![Topology image](https://www.dropbox.com/s/9ql6hpvveuxet16/Terrain.png?dl=0)
